@@ -1,7 +1,2 @@
 Hello World!
-<<<<<<< HEAD
-Welcome to branch A
-
-=======
 Welcome to branch B
->>>>>>> branch-B
